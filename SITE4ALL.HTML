@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>4all</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: white;
+      overflow-x: hidden;
+      background: linear-gradient(270deg, #ff6a00, #ee7752, #23d5ab, #23a6d5, #ffb347);
+      background-size: 1000% 1000%;
+      animation: gradientShift 20s ease infinite;
+    }
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(0,0,0,0.5);
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(255,179,71,0.4);
+    }
+    header {
+      text-align: center;
+      padding-bottom: 30px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header h1 span {
+      color: #ffb347;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+      cursor: pointer;
+    }
+    nav a:hover {
+      color: #ffb347;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+    section p.intro {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      color: #ffe0a3;
+      display: none;
+      white-space: pre-line;
+    }
+    section p.intro.active {
+      display: block;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: none;
+      font-size: 1rem;
+      resize: vertical;
+    }
+    form button {
+      background: #ffb347;
+      border: none;
+      padding: 14px;
+      font-weight: bold;
+      font-size: 1.2rem;
+      color: #111;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      width: 100%;
+    }
+    form button:hover {
+      background: #ffa500;
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      margin-top: 10px;
+      background-color: #25d366;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: background-color 0.3s ease;
+    }
+    .whatsapp-btn:hover {
+      background-color: #1ebe57;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      background: rgba(0,0,0,0.3);
+      border-radius: 0 0 12px 12px;
+      color: #ddd;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Welcome to <span>4all</span></h1>
+      <p>Your partner in cybersecurity and elite website creation.</p>
+      <nav>
+        <a data-section="welcome">Welcome</a>
+        <a data-section="security">Advanced Security</a>
+        <a data-section="websites">Advanced Websites</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="welcome">
+        <h2>Welcome to 4all Community</h2>
+        <p class="intro active" id="intro-welcome">
+We are a team of elite professionals with over 15 years of experience.
+Our mission is to bring cybersecurity and world-class websites to everyone.
+You can rely on us to protect your personal or business digital footprint.
+With monthly service plans and rapid response times, we’re always ready.
+We encrypt all your sensitive data and provide custom security solutions.
+We build clean, modern, and responsive websites for all industries.
+We give every client personal attention to make sure they’re satisfied.
+You get full ownership of your website and its source code.
+We use the latest technology to ensure speed, security, and design.
+We listen to your vision and turn it into a fully working online product.
+Our community is built on trust, reliability, and high standards.
+We continue to improve and evolve our services constantly.
+We offer support and maintenance to keep your tools running perfectly.
+We welcome individuals, startups, and large companies alike.
+Join 4all today — and elevate your digital presence securely.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2>🔒 Advanced Security 4all</h2>
+        <p class="intro" id="intro-security">
+Advanced Security 4all is built to keep your data private and protected.
+We monitor, detect, and defend against online threats 24/7.
+Each customer gets their own encrypted digital vault.
+All data is stored securely and never shared.
+We protect your identity, passwords, and communication.
+Phishing and hacking protection is active in real-time.
+We also offer protection for your Wi-Fi and connected devices.
+You’ll get monthly status reports and security tips.
+We offer cyber-education to improve your team’s awareness.
+From phone to laptop, you’re covered across all devices.
+Our service includes threat simulations and emergency response.
+All data is GDPR compliant and privacy focused.
+We do not sell or rent client data, ever.
+Advanced Security 4all is flexible — for individuals or companies.
+Get started today and protect what matters most.
+        </p>
+      </section>
+
+      <section id="websites">
+        <h2>💻 Advanced Websites 4all</h2>
+        <p class="intro" id="intro-websites">
+We craft fast, powerful websites tailored to your business or project.
+Every site is 100% mobile-friendly and SEO optimized.
+We offer design mockups before development even begins.
+Our code is clean, scalable, and highly secure.
+We integrate payment gateways, forms, animations, and more.
+You’ll get full ownership and editable source files.
+Need an online store? We offer eCommerce-ready platforms.
+Want to showcase a portfolio? We’ll design it with elegance.
+We also build blogs, landing pages, and business sites.
+All sites are hosted on fast, reliable servers.
+Our team can manage content updates for you.
+Every project comes with post-launch support.
+You choose from our layouts or request a custom design.
+You can see examples before we start your project.
+Launch your dream site now with Advanced Websites 4all.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>📩 Contact Us</h2>
+        <p>Ready to secure your life or get a pro site? Let’s talk.</p>
+        <form id="contact-form">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Your Email" required />
+          <textarea id="message" placeholder="What do you need?" rows="4" required></textarea>
+          <button type="submit">Send</button>
+          <a href="https://wa.me/21693105889" target="_blank" class="whatsapp-btn">
+            Contact via WhatsApp
+          </a>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 4all Community. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    const form = document.getElementById('contact-form');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = encodeURIComponent(document.getElementById('name').value.trim());
+      const email = encodeURIComponent(document.getElementById('email').value.trim());
+      const message = encodeURIComponent(document.getElementById('message').value.trim());
+
+      if (!name || !email || !message) {
+        alert('Please fill all fields!');
+        return;
+      }
+
+      const whatsappNumber = '21693105889';
+      const text = `New Contact Form Submission 
+Name: ${name}
+Email: ${email}
+Message: ${message}`;
+
+      const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+      window.open(whatsappURL, '_blank');
+    });
+
+    // Navigation behavior
+    const links = document.querySelectorAll('nav a[data-section]');
+    const intros = {
+      welcome: document.getElementById('intro-welcome'),
+      security: document.getElementById('intro-security'),
+      websites: document.getElementById('intro-websites')
+    };
+
+    links.forEach(link => {
+      link.addEventListener('click', () => {
+        const section = link.getAttribute('data-section');
+        for (const key in intros) {
+          intros[key].classList.remove('active');
+        }
+        if (intros[section]) {
+          intros[section].classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
